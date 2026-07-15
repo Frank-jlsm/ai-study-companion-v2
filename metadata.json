@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Companion",
+  "description": "An AI-powered study assistant for students to upload course materials (PPTs, textbooks, homework, assessments) and generate custom summaries, practice quizzes, and detailed explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
