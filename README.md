@@ -19,3 +19,6 @@ View your app in AI Studio: https://ai.studio/apps/452c8085-e2bd-47b5-a4d7-52658
 3. Run the app:
    `npm run dev`
 # ai-study-companion
+
+
+Hello
